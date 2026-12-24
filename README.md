@@ -16,6 +16,26 @@ A desktop Point of Sale (POS) application built with **C# Windows Forms** and a 
 
 ---
 
+## 📸 Screenshots
+
+| Login | Register |
+|---|---|
+| ![Login](screenshots/Login%20page.png) | ![Register](screenshots/Register%20page.png) |
+
+| Dashboard | Category Management |
+|---|---|
+| ![Dashboard](screenshots/Dashboard%20page.png) | ![Category Management](screenshots/Category%20Management%20page.png) |
+
+| Product Management | Customer Management |
+|---|---|
+| ![Product Management](screenshots/Product%20Management%20Form%20page.png) | ![Customer Management](screenshots/Customer%20management%20form.png) |
+
+| New Sale | Sales History |
+|---|---|
+| ![New Sale](screenshots/New%20Sale%20Form.png) | ![Sales History](screenshots/Sales%20History%20Form.png) |
+
+---
+
 ## 🛠️ Tech Stack
 
 | Layer            | Technology                        |
