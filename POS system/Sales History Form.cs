@@ -30,7 +30,7 @@ namespace POS_system
                             Sales.SaleID,
                             Sales.SaleDate,
                             Customers.CustomerName,
-                            Sales.GrandTotal
+                            Sales.TotalAmount AS GrandTotal
                             FROM Sales
                             INNER JOIN Customers
                             ON Sales.CustomerID = Customers.CustomerID";
@@ -66,15 +66,20 @@ namespace POS_system
         {
             SqlConnection con = new SqlConnection(connectionString);
 
-            string query = @"SELECT 
-                            Sales.SaleID,
-                            Sales.SaleDate,
-                            Customers.CustomerName,
-                            Sales.GrandTotal
-                            FROM Sales
-                            INNER JOIN Customers
-                            ON Sales.CustomerID = Customers.CustomerID
-                            WHERE Sales.SaleID LIKE @search";
+            string query = @"SELECT
+                    Sales.SaleID,
+                    Sales.SaleDate,
+                    Customers.CustomerName,
+                    Products.ProductName,
+                    SaleItems.Quantity,
+                    SaleItems.UnitPrice,
+                    SaleItems.LineTotal,
+                    Sales.GrandTotal
+                 FROM Sales
+                 INNER JOIN Customers ON Sales.CustomerID = Customers.CustomerID
+                 INNER JOIN SaleItems ON Sales.SaleID = SaleItems.SaleID
+                 INNER JOIN Products ON SaleItems.ProductID = Products.ProductID
+                 WHERE Sales.SaleID = @id";
 
             SqlDataAdapter da = new SqlDataAdapter(query, con);
 

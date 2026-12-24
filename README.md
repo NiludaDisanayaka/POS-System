@@ -52,7 +52,7 @@ A desktop Point of Sale (POS) application built with **C# Windows Forms** and a 
 - **Sale** — `SaleID`, `SaleDate`, `CustomerID`, `GrandTotal`
 - **SaleDetails** — `SaleDetailID`, `SaleID`, `ProductID`, `Quantity`, `UnitPrice`, `LineTotal`
 
-> ⚠️ Table names must be consistent everywhere they're referenced (e.g. `Products` not `Product`, `Categories` not `Category`, `Customers` not `Customer`). A number of earlier bugs in this project came from that exact mismatch.
+
 
 ---
 
